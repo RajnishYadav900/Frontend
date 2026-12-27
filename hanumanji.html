@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jai Bajrang Bali</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    overflow-x: hidden;
+    font-family: "Noto Sans Devanagari", "Mangal", sans-serif;
+    text-align: center;
+    background: linear-gradient(-45deg, #7a1f0b, #e8590c, #c92a2a, #f59f00);
+    background-size: 400% 400%;
+    animation: sky 10s ease infinite;
+  }
+
+  main { width: min(95vw, 460px); position: relative; z-index: 1; }
+
+  h1, h2 { color: #fff3bf; animation: textGlow 2s ease-in-out infinite alternate; }
+  h1 { font-size: 1.9rem; }
+  h2 { font-size: 2.2rem; }
+
+  svg { display: block; width: 100%; height: auto; }
+
+  .halo  { transform-origin: 200px 190px; animation: pulse 3s ease-in-out infinite; }
+  .rays  { transform-origin: 200px 190px; animation: spin 20s linear infinite; }
+  .god   { animation: float 4s ease-in-out infinite; }
+  .gada  { transform-origin: 292px 420px; animation: swing 3s ease-in-out infinite; }
+  .eyes  { transform-origin: 200px 187px; animation: blink 4s infinite; }
+  .tilak { animation: shine 1.5s ease-in-out infinite alternate; }
+
+  /* Falling flower petals */
+  .petal {
+    position: fixed;
+    top: -30px;
+    width: 14px;
+    height: 20px;
+    background: #ffd43b;
+    border-radius: 100% 0 100% 0;
+    animation: fall 7s linear infinite;
+  }
+  .petal:nth-of-type(even) { background: #ff8787; }
+  .petal:nth-of-type(1) { left: 5%;  animation-delay: 0s; }
+  .petal:nth-of-type(2) { left: 17%; animation-delay: 3s; }
+  .petal:nth-of-type(3) { left: 29%; animation-delay: 1s; }
+  .petal:nth-of-type(4) { left: 41%; animation-delay: 5s; }
+  .petal:nth-of-type(5) { left: 55%; animation-delay: 2s; }
+  .petal:nth-of-type(6) { left: 68%; animation-delay: 6s; }
+  .petal:nth-of-type(7) { left: 80%; animation-delay: 4s; }
+  .petal:nth-of-type(8) { left: 92%; animation-delay: 1.5s; }
+
+  @keyframes sky      { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+  @keyframes textGlow { from { text-shadow: 0 0 5px #ffd43b; } to { text-shadow: 0 0 25px #ffd43b, 0 0 45px #ff922b; } }
+  @keyframes pulse    { 0%, 100% { transform: scale(0.95); opacity: 0.6; } 50% { transform: scale(1.05); opacity: 1; } }
+  @keyframes spin     { to { transform: rotate(360deg); } }
+  @keyframes float    { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+  @keyframes swing    { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(8deg); } }
+  @keyframes blink    { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+  @keyframes shine    { to { filter: drop-shadow(0 0 8px #fff3bf); } }
+  @keyframes fall     { to { transform: translate(60px, 110vh) rotate(720deg); } }
+</style>
+</head>
+<body>
+  <span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span>
+  <span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span>
+
+  <main>
+    <h1>॥ जय श्री राम ॥</h1>
+
+    <svg viewBox="0 0 400 440" role="img" aria-label="Bajrang Bali">
+      <circle class="rays" cx="200" cy="190" r="170" fill="none" stroke="#ffe066" stroke-width="30" stroke-dasharray="8 18.7"/>
+      <circle class="halo" cx="200" cy="190" r="150" fill="#ffe066"/>
+
+      <g class="god">
+        <g class="gada">
+          <path d="M322 210 L292 420" stroke="#b8860b" stroke-width="14" stroke-linecap="round"/>
+          <circle cx="327" cy="175" r="42" fill="#f2b705" stroke="#8a5a00" stroke-width="4"/>
+          <path d="M288 163 Q327 185 366 163 M290 195 Q327 217 364 195" fill="none" stroke="#8a5a00" stroke-width="4"/>
+          <path d="M327 133 l-9 -22 h18 z" fill="#f2b705"/>
+        </g>
+
+        <!-- Body and garland -->
+        <path d="M85 440 Q90 320 160 300 H240 Q310 320 315 440 Z" fill="#e8590c"/>
+        <path d="M110 345 L285 440 H235 L98 372 Z" fill="#c92a2a"/>
+        <path d="M145 312 Q200 440 255 312" fill="none" stroke="#ffd43b" stroke-width="16" stroke-linecap="round" stroke-dasharray="1 19"/>
+
+        <!-- Ears and earrings -->
+        <g fill="#f76707"><circle cx="108" cy="200" r="28"/><circle cx="292" cy="200" r="28"/></g>
+        <g fill="none" stroke="#ffd43b" stroke-width="6"><circle cx="103" cy="233" r="13"/><circle cx="297" cy="233" r="13"/></g>
+
+        <!-- Face -->
+        <ellipse cx="200" cy="208" rx="90" ry="103" fill="#f76707"/>
+        <ellipse cx="200" cy="254" rx="62" ry="49" fill="#ffc9a0"/>
+
+        <g class="eyes">
+          <g fill="#fff"><ellipse cx="165" cy="187" rx="21" ry="12"/><ellipse cx="235" cy="187" rx="21" ry="12"/></g>
+          <g fill="#3b1d0a"><circle cx="168" cy="188" r="8"/><circle cx="232" cy="188" r="8"/></g>
+        </g>
+        <path d="M140 171 Q164 157 188 172 M212 172 Q236 157 260 171" fill="none" stroke="#3b1d0a" stroke-width="5" stroke-linecap="round"/>
+
+        <!-- Nose and smile -->
+        <path d="M185 229 Q200 220 215 229 Q208 242 200 242 Q192 242 185 229 Z" fill="#a8480f"/>
+        <path d="M200 242 V260 M166 263 Q200 290 234 263" fill="none" stroke="#8a2f0b" stroke-width="5" stroke-linecap="round"/>
+
+        <g class="tilak" fill="none" stroke-linecap="round">
+          <path d="M187 137 Q189 180 200 188 Q211 180 213 137" stroke="#c92a2a" stroke-width="6"/>
+          <path d="M200 143 V174" stroke="#ffd43b" stroke-width="5"/>
+        </g>
+
+        <!-- Crown -->
+        <path d="M115 140 L122 75 L158 103 L200 35 L242 103 L278 75 L285 140 Q200 108 115 140 Z" fill="#fcc419" stroke="#8a5a00" stroke-width="4" stroke-linejoin="round"/>
+        <g fill="#c92a2a"><circle cx="200" cy="92" r="11"/><circle cx="152" cy="116" r="7"/><circle cx="248" cy="116" r="7"/></g>
+        <g fill="#fcc419"><circle cx="122" cy="72" r="8"/><circle cx="200" cy="32" r="9"/><circle cx="278" cy="72" r="8"/></g>
+      </g>
+    </svg>
+
+    <h2>जय बजरंग बली</h2>
+  </main>
+</body>
+</html>

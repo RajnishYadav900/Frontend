@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* set same color as all button background after project */
+@theme{
+    --color-primary:#3251a8;
+    --color-secondary:#f59e0b;
+}
+/* text arrange in side  */
+@layer components{
+    .container{
+        @apply max-w-6xl mx-auto px-5
+    }
+    .section-btn{
+        @apply bg-secondary px-9 py-2 rounded-full text-lg
+    }
+    .primary-btn{
+        @apply px-5 py-2 bg-secondary capitalize rounded-md font-medium duration-300 hover:bg-amber-700
+    }
+    .secondary-btn{
+        @apply border-2 border-white text-white px-5 py-2 rounded-md hover:bg-white hover:text-gray-600
+        text-sm md:text-base duration-500
+    }
+}
