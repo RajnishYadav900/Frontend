@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* same color as all in one / root color */
+@theme{
+    --color-primary:#f59e0b
+
+}
+
+@layer components{
+    .container{
+        @apply max-w-6xl mx-auto px-5
+    }
+}

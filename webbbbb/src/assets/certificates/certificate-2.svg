@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#030712" />
+    </linearGradient>
+    <linearGradient id="borderGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="550" rx="16" fill="url(#bgGrad2)" />
+  <rect x="24" y="24" width="752" height="502" rx="12" fill="none" stroke="url(#borderGrad2)" stroke-width="2" stroke-dasharray="8 4" opacity="0.85" />
+  <rect x="36" y="36" width="728" height="478" rx="8" fill="rgba(15, 23, 42, 0.6)" stroke="rgba(168, 85, 247, 0.2)" stroke-width="1" />
+
+  <!-- Corner Accents -->
+  <path d="M 24 60 L 24 24 L 60 24" fill="none" stroke="#a855f7" stroke-width="4" />
+  <path d="M 776 60 L 776 24 L 740 24" fill="none" stroke="#a855f7" stroke-width="4" />
+  <path d="M 24 490 L 24 526 L 60 526" fill="none" stroke="#6366f1" stroke-width="4" />
+  <path d="M 776 490 L 776 526 L 740 526" fill="none" stroke="#6366f1" stroke-width="4" />
+
+  <!-- SAMPLE WATERMARK -->
+  <g transform="translate(400, 275) rotate(-22)">
+    <rect x="-240" y="-35" width="480" height="70" rx="8" fill="rgba(239, 68, 68, 0.12)" stroke="rgba(239, 68, 68, 0.4)" stroke-width="1.5" stroke-dasharray="6 4" />
+    <text text-anchor="middle" y="14" font-family="'Space Grotesk', sans-serif" font-size="34" font-weight="900" fill="#ef4444" opacity="0.75" letter-spacing="6">SAMPLE CERTIFICATE</text>
+  </g>
+
+  <!-- Badge -->
+  <circle cx="400" cy="100" r="32" fill="#312e81" stroke="#a855f7" stroke-width="2" />
+  <path d="M 390 100 L 397 107 L 412 92" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Title & Text -->
+  <text x="400" y="165" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" fill="#c084fc" letter-spacing="4">TECHNICAL MERIT ACCOMPLISHMENT</text>
+  <text x="400" y="210" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="26" font-weight="800" fill="#f8fafc">JavaScript Algorithms &amp; Data Structures</text>
+  <text x="400" y="245" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" fill="#94a3b8">Mastery in ES6+, asynchronous JavaScript logic, recursions, and core algorithmic problem solving.</text>
+
+  <rect x="220" y="280" width="360" height="50" rx="8" fill="rgba(30, 41, 59, 0.7)" stroke="rgba(168, 85, 247, 0.3)" />
+  <text x="400" y="312" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#c084fc">Rajnish Kumar Yadav</text>
+
+  <g transform="translate(100, 410)">
+    <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#64748b">ISSUING ACADEMY</text>
+    <text x="0" y="22" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Online Developer Academy (Sample)</text>
+  </g>
+
+  <g transform="translate(400, 410)">
+    <text x="0" y="0" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#64748b">CREDENTIAL ID</text>
+    <text x="0" y="22" text-anchor="middle" font-family="'Fira Code', monospace" font-size="14" fill="#c084fc">SAMPLE-JS-DSA-44102</text>
+  </g>
+
+  <g transform="translate(700, 410)">
+    <text x="0" y="0" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#64748b">STATUS</text>
+    <text x="0" y="22" text-anchor="end" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="600" fill="#10b981">Verified Sample</text>
+  </g>
+</svg>

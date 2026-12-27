@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <rect width="600" height="360" fill="#022c22" />
+  <rect x="20" y="20" width="560" height="320" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+  <rect x="20" y="20" width="560" height="40" rx="12" fill="#022c22" />
+  <circle cx="45" cy="40" r="5" fill="#ef4444" />
+  <circle cx="62" cy="40" r="5" fill="#f59e0b" />
+  <circle cx="79" cy="40" r="5" fill="#10b981" />
+  
+  <!-- Hospital UI elements -->
+  <g transform="translate(45, 80)">
+    <!-- Metric 1 -->
+    <rect x="0" y="0" width="110" height="60" rx="6" fill="#047857" />
+    <text x="15" y="25" font-family="'Space Grotesk', sans-serif" font-size="11" fill="#a7f3d0">Active Patients</text>
+    <text x="15" y="48" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#ffffff">1,248</text>
+
+    <!-- Metric 2 -->
+    <rect x="130" y="0" width="110" height="60" rx="6" fill="#047857" />
+    <text x="145" y="25" font-family="'Space Grotesk', sans-serif" font-size="11" fill="#a7f3d0">On-Duty Doctors</text>
+    <text x="145" y="48" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#ffffff">42</text>
+
+    <!-- Metric 3 -->
+    <rect x="260" y="0" width="110" height="60" rx="6" fill="#047857" />
+    <text x="275" y="25" font-family="'Space Grotesk', sans-serif" font-size="11" fill="#a7f3d0">Appointments</text>
+    <text x="275" y="48" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#ffffff">96</text>
+
+    <!-- Metric 4 -->
+    <rect x="390" y="0" width="120" height="60" rx="6" fill="#047857" />
+    <text x="405" y="25" font-family="'Space Grotesk', sans-serif" font-size="11" fill="#a7f3d0">Bed Occupancy</text>
+    <text x="405" y="48" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#ffffff">84%</text>
+  </g>
+
+  <!-- Table View Representation -->
+  <rect x="45" y="160" width="510" height="155" rx="8" fill="#022c22" stroke="#059669" />
+  <rect x="45" y="160" width="510" height="30" rx="8" fill="#065f46" />
+  <text x="65" y="180" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#d1fae5">PATIENT NAME</text>
+  <text x="220" y="180" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#d1fae5">DEPARTMENT</text>
+  <text x="370" y="180" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#d1fae5">STATUS</text>
+  
+  <line x1="45" y1="225" x2="555" y2="225" stroke="#047857" />
+  <line x1="45" y1="265" x2="555" y2="265" stroke="#047857" />
+</svg>

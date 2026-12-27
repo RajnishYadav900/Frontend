@@ -1,0 +1,6 @@
+This is a placeholder for Rajnish Kumar Yadav's Resume PDF.
+
+To update with your actual resume:
+1. Place your compiled PDF file into the `public/` directory.
+2. Name it exactly: `Rajnish-Kumar-Yadav-Resume.pdf`
+3. The portfolio download button will automatically serve and download this PDF.
